@@ -133,16 +133,6 @@ cc_binary {
 }
 
 cc_binary {
-    name: "vahevcencode",
-
-    srcs: [
-        "encode/hevcencode.c",
-    ],
-
-    defaults: ["libva_utils_bin_defaults"],
-}
-
-cc_binary {
     name: "vavp8enc",
 
     srcs: [
